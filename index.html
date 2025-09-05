@@ -44,15 +44,9 @@
                         </div>
                         <ul tabindex="0"
                             class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
-                            <li><a>Item 1</a></li>
-                            <li>
-                                <a>Parent</a>
-                                <ul class="p-2">
-                                    <li><a>Submenu 1</a></li>
-                                    <li><a>Submenu 2</a></li>
-                                </ul>
-                            </li>
-                            <li><a>Item 3</a></li>
+                            <button class="btn"><i class="fa-solid fa-circle-question"></i>FAQ</button>
+                            <button class="btn"><i class="fa-solid fa-book-open"></i>Learn</button>
+                            <button class="btn"><i class="fa-solid fa-arrow-right-from-bracket"></i></i>Logout</button>
                         </ul>
                     </div>
                     <a class="flex items-center gap-1 font-bold text-xl">
@@ -101,7 +95,7 @@
                 <button id="search-btn" class="btn btn-primary join-item">Search</button>
             </div>
 
-            <div id="card-container" class="w-11/12 mx-auto bg-gray-100 rounded-2xl grid grid-cols-3 gap-4 p-4 my-14">
+            <div id="card-container" class="w-11/12 mx-auto bg-gray-100 rounded-2xl grid grid-cols-1 md:grid-cols-3 gap-4 p-4 my-14">
                 <div class="col-span-full text-center my-10 space-y-5">
                     <p class="text-gray-600">আপনি এখনো কোন Lesson Select করেন নি</p>
                     <h1 class="text-4xl font-semibold">একটি Lesson Select করুন।</h1>
@@ -133,4 +127,5 @@
 
     <script src="./script/script.js"></script>
 </body>
+
 </html>
